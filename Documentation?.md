@@ -14,6 +14,6 @@ The correct game object id can be derived from the id of the player who owns it 
 
 | Unit ID | Unit          |
 |---------|---------------|
-| 0       | 1 land troop  |
-| 1       | 2 land troops |
-| 2       | 3 land troops |
+| 1       | 1 land troop  |
+| 2       | 2 land troops |
+| 3       | 3 land troops |
