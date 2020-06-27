@@ -17,3 +17,13 @@ The correct game object id can be derived from the id of the player who owns it 
 | 1       | 1 land troop  |
 | 2       | 2 land troops |
 | 3       | 3 land troops |
+
+### Game state
+
+`game_state` defines what is displayed on screen.
+
+| Value       | Game State                                               |
+|-------------|----------------------------------------------------------|
+| `{nil, {}}` | Map Screen                                               |
+| `{0, {}}`   | Menu Screen - game_state[2] stores the displayed actions |
+| `{1, {}}`   | Info Popup - game_state[2] stores the popup text         |
